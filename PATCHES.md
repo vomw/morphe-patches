@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.19.0** (`main`) · **374 patches** across **243 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.20.0-dev.6** (`dev`) · **379 patches** across **245 apps** · back to [README](README.md)
 
 ---
 
@@ -730,14 +730,13 @@
 
 | Patch | Details |
 |---|---|
-| **Disable Tracking** | Disables UMeng analytics and crash reporting in ES File Explorer. |
 | **Unlock VIP Lifetime** | Unlocks VIP lifetime features in ES File Explorer. |
 
 ---
 
 ## Excel (com.microsoft.office.excel)
 
-**Supported versions:** `16.0.20228.20090`
+**Supported versions:** `16.0.20326.20034`
 
 | Patch | Details |
 |---|---|
@@ -1264,7 +1263,7 @@
 
 ## Monet (com.klevico.monet)
 
-**Supported versions:** `1.0.73`
+**Supported versions:** `1.0.76`
 
 | Patch | Details |
 |---|---|
@@ -1484,11 +1483,11 @@
 
 ## Permission Pilot (eu.darken.myperm)
 
-**Supported versions:** `2.2.0-rc0`
+**Supported versions:** `2.2.2-rc0`
 
 | Patch | Details |
 |---|---|
-| **Unlock Pro** | Unlocks all Pro features in app. |
+| **Unlock Pro** | Unlocks Permission Pilot Pro by forcing isPro=true in the billing Info object. |
 
 ---
 
@@ -1509,6 +1508,18 @@
 | Patch | Details |
 |---|---|
 | **Unlock Premium** | Bypasses PairIP DRM license check, removes all paywalls, and unlocks all premium features including cloud sync and remote access. |
+
+---
+
+## PicsArt (com.picsart.studio)
+
+**Supported versions:** `30.5.5`
+
+| Patch | Details |
+|---|---|
+| **Remove Ads** | Disables PicsArt banner and interstitial ads by forcing the central AdsManager gate to ads-off. |
+| **Remove Watermark** | Removes the PicsArt watermark from exported photos and videos. |
+| **Unlock Premium** | Unlocks PicsArt premium locally: forces the subscription state to subscribed at the data-class root so tools/effects unlock and upgrade prompts are skipped. |
 
 ---
 
@@ -1549,16 +1560,6 @@
 | Patch | Details |
 |---|---|
 | **Unlock PRO** | Unlocks all PRO features by permanently reporting a purchased state. |
-
----
-
-## Plank Workout (fat.burnning.plank.fitness.loseweight)
-
-**Supported versions:** `1.4.3`
-
-| Patch | Details |
-|---|---|
-| **Unlock premium** | Unlocks all premium features across all Leap Fitness Group apps by overriding the IapSp isFree checks. |
 
 ---
 
@@ -1719,6 +1720,16 @@
 | Patch | Details |
 |---|---|
 | **Unlock Pro** | Unlocks premium features in app. |
+
+---
+
+## PortDroid (com.stealthcopter.portdroid)
+
+**Supported versions:** `1.0.7`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro** | Unlocks PortDroid Pro features by bypassing the Google Play Billing check, the SharedPreferences pro gate, and the signature tamper check. |
 
 ---
 
@@ -2112,6 +2123,17 @@
 
 ---
 
+## Teams (com.microsoft.teams)
+
+**Supported versions:** `1416/1.0.0.2026152302`
+
+| Patch | Details |
+|---|---|
+| **Privacy Enhancements** | Suppresses outbound read receipts and prevents admin quiet-hours policies from overriding your presence status. |
+| **Unlock Teams** | Unlocks Teams Premium features. |
+
+---
+
 ## Telegram (org.telegram.messenger)
 
 **Supported versions:** `12.9.2`
@@ -2123,13 +2145,12 @@
 | **Anti-screenshot notification** | Blocks screenshot notifications from being sent to the other user. |
 | **Bypass channel restrictions** | Allows opening, viewing, saving and forwarding content from restricted, sensitive, and copyright-restricted channels. |
 | **Bypass content restrictions** | Allows saving and forwarding content from restricted channels, chats, and users. |
-| **Bypass integrity check** | Spoofs certificate fingerprint and SafetyNet results so login works on a patched APK. |
-| **Disable auto-update** | Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. |
+| **Bypass integrity check** | Spoofs certificate fingerprint and SafetyNet results so login works on patched APK. |
+| **Disable auto-update** | Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. On Telegram Plus also disables the Plus-specific updater and update settings flag. |
 | **Disable channel switching** | Disables the pull-down gesture that switches to the next unread channel. |
-| **Download speed boost** | Increases download chunk size to 512 KB and max concurrent requests to 8. |
-| **Hide typing indicator** | Hides your typing indicator from other users in all chats. |
-| **Premium UI** | Hides story strip, allows saving stories, suppresses story/translate nags, enables swipe-back everywhere, and suppresses pinned message server fetches. |
-| **Remove ads** | Removes sponsored messages and video ads from all chats and channels. |
+| **Download speed boost** | Increases download chunk size to 1 MB and max concurrent requests to 12. |
+| **Hide typing indicator** | Hides your typing indicator from other users in all chats. On Telegram Plus also silences the controller-level sendTyping dispatcher. |
+| **Remove ads** | Removes sponsored messages and video ads from all chats and channels. On Telegram Plus also blocks native banner and inline ads. |
 | **Unlock Premium** | Unlocks Telegram Premium features for the current account. |
 | **Voice to music** | Plays voice notes in the full music player with seek bar and background playback. |
 
@@ -2146,15 +2167,13 @@
 | **Anti-screenshot notification** | Blocks screenshot notifications from being sent to the other user. |
 | **Bypass channel restrictions** | Allows opening, viewing, saving and forwarding content from restricted, sensitive, and copyright-restricted channels. |
 | **Bypass content restrictions** | Allows saving and forwarding content from restricted channels, chats, and users. |
-| **Bypass integrity check** | Spoofs certificate fingerprint and SafetyNet results so login works on a patched APK. |
-| **Disable analytics** | Blocks all Firebase analytics and event tracking in Telegram Plus. |
-| **Disable auto-update** | Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. |
+| **Bypass integrity check** | Spoofs certificate fingerprint and SafetyNet results so login works on patched APK. |
+| **Disable analytics** | Blocks Firebase analytics and event tracking in Telegram Plus. FirebaseApp.initializeApp() is preserved so push notifications keep working. |
+| **Disable auto-update** | Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. On Telegram Plus also disables the Plus-specific updater and update settings flag. |
 | **Disable channel switching** | Disables the pull-down gesture that switches to the next unread channel. |
-| **Download speed boost** | Increases download chunk size to 512 KB and max concurrent requests to 8. |
-| **Hide typing indicator** | Hides your typing indicator from other users in all chats. |
-| **Plus Premium** | Unlocks premium UI and suppresses premium nag dialogs. isPremiumUser returns true only for self to avoid showing premium badges on others. |
-| **Premium UI** | Hides story strip, allows saving stories, suppresses story/translate nags, enables swipe-back everywhere, and suppresses pinned message server fetches. |
-| **Remove ads** | Removes sponsored messages and video ads from all chats and channels. |
+| **Download speed boost** | Increases download chunk size to 1 MB and max concurrent requests to 12. |
+| **Hide typing indicator** | Hides your typing indicator from other users in all chats. On Telegram Plus also silences the controller-level sendTyping dispatcher. |
+| **Remove ads** | Removes sponsored messages and video ads from all chats and channels. On Telegram Plus also blocks native banner and inline ads. |
 | **Unlock Premium** | Unlocks Telegram Premium features for the current account. |
 | **Voice to music** | Plays voice notes in the full music player with seek bar and background playback. |
 
@@ -2171,13 +2190,12 @@
 | **Anti-screenshot notification** | Blocks screenshot notifications from being sent to the other user. |
 | **Bypass channel restrictions** | Allows opening, viewing, saving and forwarding content from restricted, sensitive, and copyright-restricted channels. |
 | **Bypass content restrictions** | Allows saving and forwarding content from restricted channels, chats, and users. |
-| **Bypass integrity check** | Spoofs certificate fingerprint and SafetyNet results so login works on a patched APK. |
-| **Disable auto-update** | Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. |
+| **Bypass integrity check** | Spoofs certificate fingerprint and SafetyNet results so login works on patched APK. |
+| **Disable auto-update** | Disables automatic app update checks, the blocking update screen, and the proxy sponsor channel insertion. On Telegram Plus also disables the Plus-specific updater and update settings flag. |
 | **Disable channel switching** | Disables the pull-down gesture that switches to the next unread channel. |
-| **Download speed boost** | Increases download chunk size to 512 KB and max concurrent requests to 8. |
-| **Hide typing indicator** | Hides your typing indicator from other users in all chats. |
-| **Premium UI** | Hides story strip, allows saving stories, suppresses story/translate nags, enables swipe-back everywhere, and suppresses pinned message server fetches. |
-| **Remove ads** | Removes sponsored messages and video ads from all chats and channels. |
+| **Download speed boost** | Increases download chunk size to 1 MB and max concurrent requests to 12. |
+| **Hide typing indicator** | Hides your typing indicator from other users in all chats. On Telegram Plus also silences the controller-level sendTyping dispatcher. |
+| **Remove ads** | Removes sponsored messages and video ads from all chats and channels. On Telegram Plus also blocks native banner and inline ads. |
 | **Unlock Premium** | Unlocks Telegram Premium features for the current account. |
 | **Voice to music** | Plays voice notes in the full music player with seek bar and background playback. |
 
@@ -2219,11 +2237,16 @@
 
 | Patch | Details |
 |---|---|
-| **Disable Login Requirement** | Removes mandatory login gate so the app can be browsed without an account. |
+| **Disable Login Requirement** | Removes TikTok Lite mandatory login gate so the app can be browsed without an account. |
+| **Disable Telemetry** | Disables ByteDance analytics by blocking LiteApplogServiceImpl, AppLogNetworkClient, and startup tracker init tasks. |
+| **Downloads** | Enables downloading all videos |
 | **Enable Duet and Stitch** | Unlocks Duet and Stitch on all videos regardless of creator permission settings. |
-| **Feed Filter** | Removes ads, sponsored content, and commerce posts from the home feed. |
-| **Hide Live Cards** | Removes live stream cards from the home feed. |
+| **Feed Filter** | Removes ads, sponsored content, and commerce posts from the TikTok Lite home feed. |
+| **Hide CAPTCHA Popups** | Suppresses browsing CAPTCHA dialogs from SecApiImpl. |
+| **Hide Live Cards** | Removes live stream cards from the TikTok Lite home feed. |
 | **Remove Ads** | Removes feed ads, splash ads, and soft ads from TikTok Lite. |
+| **Sanitize Share URLs** | Removes tracking parameters (utm_campaign, share_link_id) from shared links. |
+| **Stop Video Looping** | Prevents videos from looping automatically after playback ends. |
 
 ---
 
